@@ -15,7 +15,7 @@ public class SignInPage {
 	    By email= By.id("email");
 	    By password=By.id("password");
 	    By submitButton= By.xpath("//button[@type='submit']");
-	    By homepageLogo =By.xpath("//img[@alt='BlinkTickets Logo Large']");
+	    By homepageLogo =By.xpath("//img[@alt='Logo Large']");
 	    
 	    
 	public SignInPage(WebDriver driver) {
@@ -24,8 +24,8 @@ public class SignInPage {
 	}
 	
     public void signin() {
-    	driver.findElement(email).sendKeys("qatestcavius@zohomail.com");
-    	driver.findElement(password).sendKeys("Inika@022");
+    	driver.findElement(email).sendKeys("abc@gmail.com");
+    	driver.findElement(password).sendKeys("123");
     	driver.findElement(submitButton).click();
     	
     }

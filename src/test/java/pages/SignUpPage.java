@@ -18,17 +18,17 @@ public class SignUpPage {
     }
     
     public void SignUp() throws InterruptedException {
-    	driver.findElement(firstname).sendKeys(firstName);
+    	driver.findElement(firstname).sendKeys("firstName");
     	Thread.sleep(1000);
-    	driver.findElement(lastname).sendKeys(lastName);
+    	driver.findElement(lastname).sendKeys("lastName");
     	Thread.sleep(1000);
-    	driver.findElement(email).sendKeys(email);
+    	driver.findElement(email).sendKeys("email");
     	Thread.sleep(1000);
-    	driver.findElement(phone).sendKeys(phoneNum);
+    	driver.findElement(phone).sendKeys("phoneNum");
     	Thread.sleep(1000);
-    	driver.findElement(password).sendKeys(password);
+    	driver.findElement(password).sendKeys("password");
     	Thread.sleep(1000);
-    	driver.findElement(confirmpassword).sendKeys(confirmPassword);
+    	driver.findElement(confirmpassword).sendKeys("confirmPassword");
     	Thread.sleep(1000);
     	driver.findElement(terms).click();
     }
