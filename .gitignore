@@ -1,0 +1,40 @@
+# Eclipse/IDE files
+.classpath
+.project
+.settings/
+
+# Maven target folder
+target/
+
+# TestNG / Selenium output
+test-output/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# Environment / sensitive files
+*.env
+*.properties
+*.config
+*.secret
+
+# Node / npm (if any JS dependencies)
+node_modules/
+
+# Generated reports
+*.html
+*.xml
+*.css
+*.js
+
+# Temporary files
+*.tmp
+*.swp
